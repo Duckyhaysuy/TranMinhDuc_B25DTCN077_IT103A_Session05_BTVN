@@ -1,0 +1,20 @@
+
+/*CSS Selector (Bộ Chọn CSS)*/
+h1{
+    background-color: yellow;
+}
+
+/*Chọn Tất Cả*/
+
+/*chọn theo id*/
+#h3-text-id{
+    color: brown;
+}
+
+/*Class*/
+.h3-text-class{
+    color: pink;
+}
+.text-aqua{
+    color: aqua;
+}
